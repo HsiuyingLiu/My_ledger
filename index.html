@@ -497,7 +497,7 @@
 
     <div class="card">
       <div class="btn-row">
-        <button class="btn btn-primary" id="exportXlsxBtn">匯出資料</button>
+        <button class="btn btn-primary" id="exportXlsxBtn">匯出資料（CSV）</button>
       </div>
       <div class="btn-row" style="margin-top:10px;">
         <button class="btn btn-secondary" id="importBtn">匯入資料</button>
@@ -1219,7 +1219,7 @@ function initEvents(){
   });
   document.getElementById("searchInput").addEventListener("input", renderSearch);
 
-  document.getElementById("exportXlsxBtn").addEventListener("click", exportXlsx);
+  document.getElementById("exportXlsxBtn").addEventListener("click", exportCsv);
 
   document.getElementById("importBtn").addEventListener("click", function(){
     document.getElementById("importFileInput").click();
